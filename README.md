@@ -141,6 +141,8 @@ default.
 - Bomb timer at the top of the screen: bomb site (A / B), time left with a
   progress bar, and a defuse progress bar that shows whether the defuse will
   finish in time
+- Spawn smokes: while you hold a smoke near spawn, marks where pros stand and aim for
+  common targets, how to throw it and where it lands (only you see it)
 - Styled after the menu, following the current theme's accent colour
 - Skin sharing (always on): stores your SteamID and your guns (with
   charms), knife, gloves and agent (with patches) for both sides on the RushUp
@@ -216,6 +218,9 @@ Visual effects only you see; each has its own switch, saved with the config.
   and empty-magazine reloads during engagements
 - Local obstacle recovery and route retries when movement is blocked
 - Movement, combat and navigation regression checks are in `tools/`
+
+Pro positions, view directions and grenade lineups are derived from
+[CounterStrike-1K](https://github.com/AnirudhhRamesh/CounterStrike-Dataset) by Anirudhh Ramesh (CC-BY-NC-4.0).
 
 ### 3D model preview
 - Weapon preview
