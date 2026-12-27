@@ -148,12 +148,16 @@ default.
   charms), knife, gloves and agent (with patches) for both sides on the RushUp
   server, and puts those of other RushUp users in your match on them. Both sides are stored, so a player's look is right the
   moment teams swap
-- In a party lobby, members see your agent, gloves and the weapon on show
-  (finish only - no wear, seed or stickers) even without RushUp
+- In a party lobby, members see default gear instead of your look ("Hide my changes
+  in lobbies" on the Assist page, on by default). Turn it off and they see your agent,
+  gloves and the weapon on show (finish only - no wear, seed or stickers) even
+  without RushUp
 
 ### Profile
-Changes what your own main menu and player card show; other players and the GC
-still see your real profile. Each item has its own switch, saved with the config,
+Changes what your own main menu and player card show; the GC still has your real
+profile. In a party the game itself sends rank, level, commends, Prime and badge to
+the other members: "Hide my changes in lobbies" (Assist page, on by default) sends
+the real ones while your own view stays the same. Each item has its own switch, saved with the config,
 and the main menu updates within a second of a change.
 - Premier rating, Competitive rank (every map) and Wingman rank, with wins
   (the season's highest CS Rating follows a custom Premier rating)
